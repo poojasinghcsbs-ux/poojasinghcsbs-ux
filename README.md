@@ -1,4 +1,8 @@
-<p align="center"><img width="100%" src="./assets/profile-banner.svg" alt="Pooja Singh · Java, DSA and Full Stack" /></p>
+<h1 align="center">POOJA SINGH</h1>
+
+<p align="center"><img width="700" src="./assets/typing.svg" alt="Java Developer, DSA Learner and Full Stack Developer" /></p>
+
+<p align="center"><img width="100%" src="./assets/animated-flow.svg" alt="Java, DSA, build, test and launch workflow" /></p>
 
 <p align="center">
   <a href="mailto:poojasinghcsbs@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pooja" /></a>
@@ -7,6 +11,8 @@
 </p>
 
 ## 👩‍💻 About Me
+
+<p align="center"><img width="100%" src="./assets/animated-terminal.svg" alt="Terminal introduction to Pooja Singh and her current focus" /></p>
 
 I’m Pooja Singh, a B.Tech student in Computer Science & Business Systems (CSBS) and an aspiring software developer.
 

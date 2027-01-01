@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="245" viewBox="0 0 900 245" role="img" aria-label="Animated terminal introducing Pooja Singh">
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111427"/><stop offset="1" stop-color="#211b39"/></linearGradient>
+    <clipPath id="l1"><rect x="30" y="54" width="180" height="28"><animate attributeName="width" values="0;180;180" keyTimes="0;.10;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="30" y="86" width="580" height="28"><animate attributeName="width" values="0;0;580;580" keyTimes="0;.11;.27;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="30" y="118" width="260" height="28"><animate attributeName="width" values="0;0;260;260" keyTimes="0;.30;.42;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l4"><rect x="30" y="150" width="650" height="28"><animate attributeName="width" values="0;0;650;650" keyTimes="0;.43;.65;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l5"><rect x="30" y="182" width="620" height="28"><animate attributeName="width" values="0;0;620;620" keyTimes="0;.67;.85;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font-family:Consolas,'Liberation Mono',monospace; font-size:17px; }
+    .cursor { animation:blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity:0 } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation:none } }
+  </style>
+  <rect x="1" y="1" width="898" height="243" rx="13" fill="url(#surface)" stroke="#62528e"/>
+  <path d="M2 40h896" stroke="#443863"/>
+  <g><circle cx="22" cy="21" r="5" fill="#ff7291"/><circle cx="39" cy="21" r="5" fill="#ffcc70"/><circle cx="56" cy="21" r="5" fill="#66dcaa"/></g>
+  <text x="450" y="26" text-anchor="middle" fill="#a8a0c9" style="font-size:13px">pooja@github: ~</text>
+  <g clip-path="url(#l1)"><text x="30" y="76" fill="#70e4c1">$ <tspan fill="#e6ddff">whoami</tspan></text></g>
+  <g clip-path="url(#l2)"><text x="30" y="108" fill="#d5c6ff">Pooja Singh · B.Tech CSBS student</text></g>
+  <g clip-path="url(#l3)"><text x="30" y="140" fill="#70e4c1">$ <tspan fill="#e6ddff">cat current-focus.txt</tspan></text></g>
+  <g clip-path="url(#l4)"><text x="30" y="172" fill="#a5b7ff">Java · Data Structures &amp; Algorithms · Full Stack · SQL</text></g>
+  <g clip-path="url(#l5)"><text x="30" y="204" fill="#f1a1d6">Open to internships and entry-level opportunities</text></g>
+  <rect class="cursor" x="30" y="218" width="9" height="14" rx="1" fill="#70e4c1"/>
+</svg>
