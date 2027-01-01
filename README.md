@@ -1,14 +1,6 @@
 <h1 align="center">POOJA SINGH</h1>
 
-<h3 align="center">Aspiring Software Developer · B.Tech CSBS Student</h3>
-
-<p align="center">👋 Welcome to my GitHub! I’m Pooja, and I’m learning to build full-stack applications while strengthening my Java and problem-solving skills.</p>
-
-<p align="center">☕ Java &amp; DSA &nbsp;·&nbsp; 🌐 Full Stack &nbsp;·&nbsp; 🗄️ SQL &amp; Databases</p>
-
-<p align="center">🎯 <strong>Open to internships and entry-level opportunities</strong></p>
-
-<p align="center"><img width="700" src="./assets/typing.svg" alt="Rotating highlights of Pooja’s Java, DSA, full-stack and database learning" /></p>
+<p align="center"><img width="760" src="./assets/intro-typing.svg" alt="Aspiring Software Developer and B.Tech CSBS student. Welcome to my GitHub! I’m Pooja, building full-stack applications while strengthening my Java and problem-solving skills. Java and DSA, Full Stack, SQL and Databases. Open to internships and entry-level opportunities." /></p>
 
 <p align="center"><img width="100%" src="./assets/animated-flow.svg" alt="Development workflow from Java and DSA through backend, frontend, testing and launch" /></p>
 
