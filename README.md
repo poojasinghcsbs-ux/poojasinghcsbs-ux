@@ -57,6 +57,16 @@ A full-stack university web application built with Java, Spring Boot, MySQL, HTM
 </p>
 <p align="center">Pull Shark ×2 · <a href="https://github.com/poojasinghcsbs-ux?tab=achievements">View on GitHub</a></p>
 
+### ⚡ PR Milestone
+
+<p align="center">
+  <a href="https://github.com/poojasinghcsbs-ux/poojasinghcsbs-ux/pull/1"><img width="68" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO — possible achievement" /></a>
+  <a href="https://github.com/poojasinghcsbs-ux/poojasinghcsbs-ux/pull/1"><img width="68" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw — possible achievement" /></a>
+</p>
+<p align="center">Possible awards · YOLO and Quickdraw</p>
+
+<p align="center"><a href="https://github.com/poojasinghcsbs-ux/poojasinghcsbs-ux/pull/1">PR #1</a> was merged in 5 seconds with no submitted reviews. GitHub decides whether to award these achievements.</p>
+
 ## 📈 GitHub Activity
 
 <p align="center">
