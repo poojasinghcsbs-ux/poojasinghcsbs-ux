@@ -1,26 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="245" viewBox="0 0 900 245" role="img" aria-label="Animated terminal introducing Pooja Singh">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="368" viewBox="0 0 900 368" role="img" aria-labelledby="title desc">
+  <title id="title">Pooja Singh profile terminal</title>
+  <desc id="desc">Pooja is a B.Tech Computer Science and Business Systems student and aspiring software developer. She is practicing Java and DSA, exploring full-stack development with React, Node.js and Express, and working with SQL, MySQL and MongoDB. She learns through projects and problem solving, is building the University Management System, and is open to internships and entry-level opportunities.</desc>
   <defs>
-    <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111427"/><stop offset="1" stop-color="#211b39"/></linearGradient>
-    <clipPath id="l1"><rect x="30" y="54" width="180" height="28"><animate attributeName="width" values="0;180;180" keyTimes="0;.10;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="l2"><rect x="30" y="86" width="580" height="28"><animate attributeName="width" values="0;0;580;580" keyTimes="0;.11;.27;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="l3"><rect x="30" y="118" width="260" height="28"><animate attributeName="width" values="0;0;260;260" keyTimes="0;.30;.42;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="l4"><rect x="30" y="150" width="650" height="28"><animate attributeName="width" values="0;0;650;650" keyTimes="0;.43;.65;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="l5"><rect x="30" y="182" width="620" height="28"><animate attributeName="width" values="0;0;620;620" keyTimes="0;.67;.85;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111629"/><stop offset=".55" stop-color="#211b3b"/><stop offset="1" stop-color="#19283f"/></linearGradient>
+    <linearGradient id="bar" x2="1" y2="0"><stop stop-color="#a78bfa"/><stop offset=".5" stop-color="#65e3d0"/><stop offset="1" stop-color="#e894d4"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#7650cb" stop-opacity=".26"/><stop offset="1" stop-color="#7650cb" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
-    text { font-family:Consolas,'Liberation Mono',monospace; font-size:17px; }
+    text { font-family:Consolas,'Liberation Mono',monospace; }
+    .command { font-size:17px; fill:#e8e1ff; font-weight:700; }
+    .label { font-size:15px; font-weight:700; }
+    .detail { font-size:16px; fill:#dddaf2; }
     .cursor { animation:blink 1s step-end infinite; }
+    .highlight { animation:highlight 9s ease-in-out infinite; opacity:0; }
+    .r1 { animation-delay:1.5s } .r2 { animation-delay:3s } .r3 { animation-delay:4.5s } .r4 { animation-delay:6s } .r5 { animation-delay:7.5s }
     @keyframes blink { 50% { opacity:0 } }
-    @media (prefers-reduced-motion: reduce) { .cursor { animation:none } }
+    @keyframes highlight { 0%,18%,100% {opacity:0} 5%,13% {opacity:.16} }
+    @media (prefers-reduced-motion:reduce) { * { animation:none !important } }
   </style>
-  <rect x="1" y="1" width="898" height="243" rx="13" fill="url(#surface)" stroke="#62528e"/>
-  <path d="M2 40h896" stroke="#443863"/>
-  <g><circle cx="22" cy="21" r="5" fill="#ff7291"/><circle cx="39" cy="21" r="5" fill="#ffcc70"/><circle cx="56" cy="21" r="5" fill="#66dcaa"/></g>
-  <text x="450" y="26" text-anchor="middle" fill="#a8a0c9" style="font-size:13px">pooja@github: ~</text>
-  <g clip-path="url(#l1)"><text x="30" y="76" fill="#70e4c1">$ <tspan fill="#e6ddff">whoami</tspan></text></g>
-  <g clip-path="url(#l2)"><text x="30" y="108" fill="#d5c6ff">Pooja Singh · B.Tech CSBS student</text></g>
-  <g clip-path="url(#l3)"><text x="30" y="140" fill="#70e4c1">$ <tspan fill="#e6ddff">cat current-focus.txt</tspan></text></g>
-  <g clip-path="url(#l4)"><text x="30" y="172" fill="#a5b7ff">Java · Data Structures &amp; Algorithms · Full Stack · SQL</text></g>
-  <g clip-path="url(#l5)"><text x="30" y="204" fill="#f1a1d6">Open to internships and entry-level opportunities</text></g>
-  <rect class="cursor" x="30" y="218" width="9" height="14" rx="1" fill="#70e4c1"/>
+  <rect x="1" y="1" width="898" height="366" rx="16" fill="url(#surface)" stroke="#7162a8"/>
+  <ellipse cx="685" cy="144" rx="210" ry="120" fill="url(#glow)"/>
+  <path d="M2 38h896" stroke="#514478"/>
+  <g><circle cx="23" cy="20" r="5" fill="#ff749a"/><circle cx="40" cy="20" r="5" fill="#ffcc75"/><circle cx="57" cy="20" r="5" fill="#67dfae"/></g>
+  <text x="450" y="25" text-anchor="middle" font-size="13" fill="#c4b9e7">pooja@github: ~</text>
+  <text x="872" y="25" text-anchor="end" font-size="10" fill="#a99bd3">PROFILE</text>
+  <rect x="27" y="55" width="3" height="59" rx="1.5" fill="url(#bar)"/>
+  <text x="40" y="70" class="command"><tspan fill="#71e7c8">$</tspan> whoami</text>
+  <text x="40" y="94" font-size="18" font-weight="700" fill="#d3c2ff">Pooja Singh <tspan fill="#9c91c3">·</tspan> Aspiring Software Developer</text>
+  <text x="40" y="116" font-size="15" fill="#b8b3d9">B.Tech Computer Science &amp; Business Systems (CSBS)</text>
+  <text x="30" y="149" class="command"><tspan fill="#71e7c8">$</tspan> cat current-focus.txt</text>
+  <rect class="cursor" x="268" y="136" width="8" height="15" rx="1" fill="#71e7c8"/>
+  <g transform="translate(30 163)">
+    <rect width="840" height="28" rx="6" fill="#302649" stroke="#514477"/>
+    <rect class="highlight" width="840" height="28" rx="6" fill="#a78bfa"/>
+    <text x="12" y="19" class="label" fill="#c7aeff">01  Java &amp; DSA</text><text x="190" y="19" class="detail">Java fundamentals, algorithms and problem solving</text>
+  </g>
+  <g transform="translate(30 195)">
+    <rect width="840" height="28" rx="6" fill="#222c45" stroke="#405779"/>
+    <rect class="highlight r1" width="840" height="28" rx="6" fill="#76ddff"/>
+    <text x="12" y="19" class="label" fill="#8bdfff">02  Full Stack</text><text x="190" y="19" class="detail">React, Node.js, Express and Spring Boot</text>
+  </g>
+  <g transform="translate(30 227)">
+    <rect width="840" height="28" rx="6" fill="#223548" stroke="#385b70"/>
+    <rect class="highlight r2" width="840" height="28" rx="6" fill="#72e4d3"/>
+    <text x="12" y="19" class="label" fill="#81e9d9">03  Databases</text><text x="190" y="19" class="detail">SQL, MySQL and MongoDB</text>
+  </g>
+  <g transform="translate(30 259)">
+    <rect width="840" height="28" rx="6" fill="#302648" stroke="#634774"/>
+    <rect class="highlight r3" width="840" height="28" rx="6" fill="#ee9fd5"/>
+    <text x="12" y="19" class="label" fill="#f2aadb">04  Learning</text><text x="190" y="19" class="detail">Building projects and practicing new concepts</text>
+  </g>
+  <g transform="translate(30 291)">
+    <rect width="840" height="28" rx="6" fill="#292849" stroke="#51547d"/>
+    <rect class="highlight r4" width="840" height="28" rx="6" fill="#a4b5ff"/>
+    <text x="12" y="19" class="label" fill="#acbaff">05  Project</text><text x="190" y="19" class="detail">University Management System</text>
+  </g>
+  <g transform="translate(30 323)">
+    <rect width="840" height="28" rx="6" fill="#213747" stroke="#41685f"/>
+    <rect class="highlight r5" width="840" height="28" rx="6" fill="#7fe9b9"/>
+    <text x="12" y="19" class="label" fill="#86efbf">06  Status</text><text x="190" y="19" class="detail">Open to internships and entry-level opportunities</text>
+  </g>
 </svg>

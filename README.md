@@ -1,8 +1,16 @@
 <h1 align="center">POOJA SINGH</h1>
 
-<p align="center"><img width="700" src="./assets/typing.svg" alt="Java Developer, DSA Learner and Full Stack Developer" /></p>
+<h3 align="center">Aspiring Software Developer · B.Tech CSBS Student</h3>
 
-<p align="center"><img width="100%" src="./assets/animated-flow.svg" alt="Java, DSA, build, test and launch workflow" /></p>
+<p align="center">👋 Welcome to my GitHub! I’m Pooja, and I’m learning to build full-stack applications while strengthening my Java and problem-solving skills.</p>
+
+<p align="center">☕ Java &amp; DSA &nbsp;·&nbsp; 🌐 Full Stack &nbsp;·&nbsp; 🗄️ SQL &amp; Databases</p>
+
+<p align="center">🎯 <strong>Open to internships and entry-level opportunities</strong></p>
+
+<p align="center"><img width="700" src="./assets/typing.svg" alt="Rotating highlights of Pooja’s Java, DSA, full-stack and database learning" /></p>
+
+<p align="center"><img width="100%" src="./assets/animated-flow.svg" alt="Development workflow from Java and DSA through backend, frontend, testing and launch" /></p>
 
 <p align="center">
   <a href="mailto:poojasinghcsbs@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pooja" /></a>
@@ -12,15 +20,7 @@
 
 ## 👩‍💻 About Me
 
-<p align="center"><img width="100%" src="./assets/animated-terminal.svg" alt="Terminal introduction to Pooja Singh and her current focus" /></p>
-
-I’m Pooja Singh, a B.Tech student in Computer Science & Business Systems (CSBS) and an aspiring software developer.
-
-- ☕ Strengthening my Java fundamentals and practicing DSA in Java
-- 🌐 Exploring full-stack development with React, Node.js and Express
-- 🗄️ Working with SQL, MySQL and MongoDB
-- 🌱 Learning through projects and problem solving
-- 🎯 Open to internships and entry-level opportunities
+<p align="center"><img width="100%" src="./assets/animated-terminal.svg" alt="Pooja Singh, B.Tech CSBS student and aspiring software developer. Learning Java and DSA, full-stack development, and databases. Building the University Management System. Open to internships and entry-level opportunities." /></p>
 
 ## ✨ Developer Sticker Collection
 
@@ -44,11 +44,14 @@ I’m Pooja Singh, a B.Tech student in Computer Science & Business Systems (CSBS
 
 <p align="center"><img src="https://skillicons.dev/icons?i=java,js,c,cpp,html,css,react,nodejs,express,mysql,mongodb,git,github,vscode&perline=7" alt="Java, JavaScript, C, C++, HTML, CSS, React, Node.js, Express, MySQL, MongoDB, Git, GitHub and VS Code" /></p>
 
-## 🚀 Featured Project
+## 🚀 What I've Built
 
-### [University Management System](https://github.com/poojasinghcsbs-ux/university-management-system)
-
-A full-stack university web application built with Java, Spring Boot, MySQL, HTML, CSS and JavaScript.
+| Project | What it does | Highlights |
+| --- | --- | --- |
+| 🎓 [ScholarMate](https://github.com/poojasinghcsbs-ux/ScholarMate) | A scholarship management platform for students to explore opportunities and track applications. | ☕ Java · Student profiles · Application history · Deadlines |
+| 🏫 [University Management System](https://github.com/poojasinghcsbs-ux/university-management-system) | A full-stack university portal for notices, courses, departments and placement information. | 🌱 Spring Boot · MySQL · Responsive dashboard · [Live demo](https://university-management-system-production-dfab.up.railway.app) |
+| 🏡 [NESTORA](https://github.com/poojasinghcsbs-ux/NESTORA-PROJECT) | A responsive real-estate discovery interface with property search and comparison. | ⚛️ React · Vite · Favorites · Compare · EMI calculator |
+| 🧩 [DSA Practice](https://github.com/poojasinghcsbs-ux/DSA-Practice) | A collection of Java solutions and notes from data structures and algorithms practice. | ☕ Java · Problem solving · Time and space complexity |
 
 ## 🏆 GitHub Achievements
 
@@ -67,7 +70,14 @@ A full-stack university web application built with Java, Spring Boot, MySQL, HTM
 
 <p align="center"><a href="https://github.com/poojasinghcsbs-ux/poojasinghcsbs-ux/pull/1">PR #1</a> was merged in 5 seconds with no submitted reviews. GitHub decides whether to award these achievements.</p>
 
-## 📈 GitHub Activity
+## 📈 GitHub Stats
+
+<p align="center"><img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=poojasinghcsbs-ux&theme=tokyonight" alt="GitHub profile details and contribution graph" /></p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=poojasinghcsbs-ux&theme=tokyonight" alt="GitHub statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=poojasinghcsbs-ux&theme=tokyonight" alt="Top languages by commit" />
+</p>
 
 <p align="center">
   <a href="https://github.com/poojasinghcsbs-ux?tab=repositories"><img src="https://img.shields.io/github/followers/poojasinghcsbs-ux?style=for-the-badge&color=6847b5&labelColor=292344&logo=github" alt="GitHub followers" /></a>
@@ -75,4 +85,6 @@ A full-stack university web application built with Java, Spring Boot, MySQL, HTM
 </p>
 <p align="center"><img height="150" src="https://streak-stats.demolab.com/?user=poojasinghcsbs-ux&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></p>
 
-<p align="center">💡 <em>Learning today, building tomorrow.</em></p>
+## 💡 Quote of the Day
+
+<p align="center"><img width="85%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote of the Day" /></p>

@@ -1,86 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Animated Java, DSA, build, test and launch workflow">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="324" viewBox="0 0 900 324" role="img" aria-labelledby="title description">
+  <title id="title">Pooja's development workflow</title>
+  <desc id="description">An animated learning path from Java and data structures through backend, frontend, testing and sharing projects.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101329"/><stop offset=".58" stop-color="#231b45"/><stop offset="1" stop-color="#121c35"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#8248d6" stop-opacity=".44"/><stop offset="1" stop-color="#8248d6" stop-opacity="0"/></radialGradient>
-    <linearGradient id="violet" x2="1" y2="1"><stop stop-color="#c4a1ff"/><stop offset="1" stop-color="#6857dc"/></linearGradient>
-    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#59dbff"/><stop offset="1" stop-color="#5472ed"/></linearGradient>
-    <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ffb2dc"/><stop offset="1" stop-color="#c366ec"/></linearGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="898" height="298" rx="18"/></clipPath>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#11152b"/><stop offset=".52" stop-color="#28204b"/><stop offset="1" stop-color="#14243c"/></linearGradient>
+    <radialGradient id="ambient"><stop stop-color="#7847d8" stop-opacity=".42"/><stop offset="1" stop-color="#7847d8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#292348"/><stop offset="1" stop-color="#171b36"/></linearGradient>
+    <linearGradient id="shine" x2="1" y2="1"><stop stop-color="#b59aff" stop-opacity=".38"/><stop offset="1" stop-color="#56e4d5" stop-opacity=".04"/></linearGradient>
+    <linearGradient id="violet" x2="1" y2="1"><stop stop-color="#d4b5ff"/><stop offset="1" stop-color="#7358e4"/></linearGradient>
+    <linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#91ffeb"/><stop offset="1" stop-color="#4788eb"/></linearGradient>
+    <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ffbddf"/><stop offset="1" stop-color="#b369ed"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#a99be2" stroke-opacity=".09"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="322" rx="20"/></clipPath>
+    <symbol id="java" viewBox="0 0 80 80">
+      <path d="M19 37h37v16q-2 13-18 13T19 53z" fill="url(#violet)" stroke="#e5d6ff" stroke-width="2"/>
+      <path d="M56 41h5q11 1 8 9t-14 8" fill="none" stroke="#d2b9ff" stroke-width="3"/>
+      <path d="M14 68q24 9 49 0M31 31c-11-8 12-10 4-21m8 21c-6-7 11-9 6-18" fill="none" stroke="#75eddf" stroke-width="3" stroke-linecap="round"/>
+      <path d="M25 47q12 5 24 0" fill="none" stroke="#f2b4dd" stroke-width="2"/>
+    </symbol>
+    <symbol id="dsa" viewBox="0 0 80 80">
+      <path d="M40 15L23 36m17-21 17 21M23 36 12 58m11-22 10 22m24-22-10 22m10-22 11 22" stroke="#82e9e5" stroke-width="2.5" fill="none"/>
+      <g fill="url(#cyan)" stroke="#bdfcf4" stroke-width="1.7"><circle cx="40" cy="15" r="7"/><circle cx="23" cy="36" r="6"/><circle cx="57" cy="36" r="6"/><circle cx="12" cy="58" r="5"/><circle cx="33" cy="58" r="5"/><circle cx="47" cy="58" r="5"/><circle cx="68" cy="58" r="5"/></g>
+    </symbol>
+    <symbol id="backend" viewBox="0 0 80 80">
+      <g fill="url(#violet)" stroke="#d5c5ff" stroke-width="1.8">
+        <rect x="11" y="12" width="58" height="16" rx="5"/><rect x="11" y="32" width="58" height="16" rx="5"/><rect x="11" y="52" width="58" height="16" rx="5"/>
+      </g>
+      <g fill="#70ebd4"><circle cx="20" cy="20" r="2.8"/><circle cx="20" cy="40" r="2.8"/><circle cx="20" cy="60" r="2.8"/></g>
+      <path d="M44 20h16m-16 20h16m-16 20h16" stroke="#33265e" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="frontend" viewBox="0 0 80 80">
+      <rect x="7" y="13" width="66" height="52" rx="7" fill="#202143" stroke="#a5b7ff" stroke-width="2.5"/>
+      <path d="M8 26h64" stroke="#a5b7ff" stroke-width="2"/>
+      <g fill="#f3a1d2"><circle cx="15" cy="20" r="2.3"/><circle cx="23" cy="20" r="2.3"/><circle cx="31" cy="20" r="2.3"/></g>
+      <rect x="15" y="34" width="20" height="22" rx="3" fill="url(#cyan)"/>
+      <path d="M42 36h20m-20 8h17m-17 8h12" stroke="#c8a8ff" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="testing" viewBox="0 0 80 80">
+      <rect x="15" y="13" width="50" height="57" rx="7" fill="#32234d" stroke="#f2a5db" stroke-width="2.5"/>
+      <rect x="28" y="8" width="24" height="10" rx="4" fill="url(#pink)"/>
+      <path d="m22 31 4 4 7-9m-11 20 4 4 7-9m-11 20 4 4 7-9" fill="none" stroke="#7cf0d7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M40 31h16M40 46h16M40 61h16" stroke="#f0b5de" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="launch" viewBox="0 0 80 80">
+      <path d="M14 62q8-17 19-20l7 8 7-8q11 3 19 20z" fill="url(#violet)" stroke="#c6b5ff" stroke-width="2"/>
+      <path d="M30 48Q23 25 40 7q17 18 10 41L40 57z" fill="#e4ebff" stroke="#a4b8ff" stroke-width="2"/>
+      <circle cx="40" cy="29" r="7" fill="url(#cyan)" stroke="#6d77d9" stroke-width="2"/>
+      <path class="flame" d="M34 55l6 17 6-17z" fill="#ffb36f"/>
+    </symbol>
   </defs>
   <style>
-    .flow { stroke-dasharray: 9 11; animation: travel 1.2s linear infinite; }
-    .pulse { animation: pulse 2.5s ease-in-out infinite; }
-    .p2 { animation-delay: .4s } .p3 { animation-delay: .8s } .p4 { animation-delay: 1.2s } .p5 { animation-delay: 1.6s }
-    .float { animation: float 2.2s ease-in-out infinite; }
-    .twinkle { animation: twinkle 2.4s ease-in-out infinite alternate; }
-    .traveler { animation: move 5s linear infinite; }
-    @keyframes travel { to { stroke-dashoffset: -40 } }
-    @keyframes pulse { 0%,100% { opacity:.24 } 45% { opacity:.9 } }
-    @keyframes float { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-6px) } }
-    @keyframes twinkle { from { opacity:.2 } to { opacity:.9 } }
-    @keyframes move { from { transform:translateX(0) } to { transform:translateX(700px) } }
-    text { font-family: Consolas, 'Liberation Mono', monospace; }
-    @media (prefers-reduced-motion: reduce) { * { animation:none !important } }
+    text { font-family:Consolas,'Liberation Mono',monospace; }
+    .light { animation:light 7.2s ease-in-out infinite; opacity:0; }
+    .s1 { animation-delay:1.2s } .s2 { animation-delay:2.4s } .s3 { animation-delay:3.6s } .s4 { animation-delay:4.8s } .s5 { animation-delay:6s }
+    .dash { stroke-dasharray:8 10; animation:dash 1.1s linear infinite; }
+    .spark { animation:spark 6s linear infinite; }
+    .twinkle { animation:twinkle 2.8s ease-in-out infinite alternate; }
+    .flame { animation:twinkle .6s ease-in-out infinite alternate; }
+    @keyframes light { 0%,17%,100% { opacity:0 } 5%,12% { opacity:1 } }
+    @keyframes dash { to { stroke-dashoffset:-36 } }
+    @keyframes spark { 0% {transform:translateX(0);opacity:0} 5% {opacity:1} 95% {opacity:1} 100% {transform:translateX(760px);opacity:0} }
+    @keyframes twinkle { from {opacity:.35} to {opacity:1} }
+    @media (prefers-reduced-motion:reduce) { * { animation:none !important } }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="900" height="300" fill="url(#bg)"/>
-    <ellipse cx="520" cy="145" rx="310" ry="170" fill="url(#glow)"/>
-    <g fill="#a995f1" class="twinkle">
-      <circle cx="35" cy="44" r="2"/><circle cx="198" cy="27" r="1.6"/><circle cx="347" cy="53" r="1.5"/>
-      <circle cx="574" cy="35" r="2"/><circle cx="747" cy="46" r="1.8"/><circle cx="865" cy="249" r="2"/>
-      <path d="M56 228l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+    <rect width="900" height="324" fill="url(#back)"/>
+    <rect width="900" height="324" fill="url(#grid)"/>
+    <ellipse cx="570" cy="160" rx="345" ry="190" fill="url(#ambient)"/>
+    <g fill="#baadf5" class="twinkle"><circle cx="24" cy="38" r="2"/><circle cx="162" cy="22" r="1.6"/><circle cx="721" cy="32" r="2"/><circle cx="867" cy="67" r="1.8"/><path d="M846 19l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+    <text x="450" y="25" text-anchor="middle" font-size="11" letter-spacing="2" fill="#a99add">DEVELOPER WORKFLOW</text>
+    <text x="450" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="24" fill="#f1eaff">From Java to full-stack apps</text>
+    <text x="450" y="76" text-anchor="middle" font-size="12" fill="#b9b2d9">A learning path for solving, building and sharing</text>
+    <path d="M85 238v22m146-22v22m146-22v22m146-22v22m146-22v22m146-22v22" stroke="#7160ad" stroke-width="2"/>
+    <path d="M65 260h770" stroke="#514577" stroke-width="3" stroke-linecap="round"/>
+    <path class="dash" d="M65 260h770" stroke="#70e8d8" stroke-width="2.5" stroke-linecap="round"/>
+    <circle class="spark" cx="65" cy="260" r="5" fill="#c4fff3"/>
+    <g transform="translate(20 94)">
+      <rect width="130" height="144" rx="13" fill="url(#panel)" stroke="#7460ad"/>
+      <rect class="light" width="130" height="144" rx="13" fill="url(#shine)" stroke="#c2aaff" stroke-width="2"/>
+      <text x="11" y="17" font-size="10" fill="#a99be0">01</text>
+      <use href="#java" x="30" y="20" width="70" height="70"/>
+      <text x="65" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#eee5ff">Java</text>
+      <text x="65" y="130" text-anchor="middle" font-size="11" fill="#b5acd6">Language</text>
     </g>
-    <text x="450" y="32" text-anchor="middle" font-size="13" fill="#a7a1cd">what I do: <tspan fill="#69e4dc">turn ideas into working software</tspan></text>
-    <path d="M100 183H800" stroke="#514785" stroke-width="3" stroke-linecap="round"/>
-    <path class="flow" d="M100 183H800" stroke="#61e0d1" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-    <circle class="traveler" cx="100" cy="183" r="5" fill="#a7fff0"/>
-    <g fill="none" stroke-width="2" class="pulse">
-      <rect x="46" y="76" width="108" height="94" rx="13" stroke="#a98bff"/>
+    <g transform="translate(166 94)">
+      <rect width="130" height="144" rx="13" fill="url(#panel)" stroke="#548b9e"/>
+      <rect class="light s1" width="130" height="144" rx="13" fill="url(#shine)" stroke="#8af1df" stroke-width="2"/>
+      <text x="11" y="17" font-size="10" fill="#86d6d1">02</text>
+      <use href="#dsa" x="30" y="20" width="70" height="70"/>
+      <text x="65" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#d2fff6">DSA</text>
+      <text x="65" y="130" text-anchor="middle" font-size="11" fill="#a8d2d3">Algorithms</text>
     </g>
-    <g transform="translate(100 125)">
-      <rect x="-43" y="-37" width="86" height="61" rx="6" fill="#191b38" stroke="#ae95ff" stroke-width="2.5"/>
-      <path d="M-34-25h29" stroke="#b194ff" stroke-width="5" stroke-linecap="round"/>
-      <path d="M-34-13h53" stroke="#65dfd5" stroke-width="5" stroke-linecap="round"/>
-      <path d="M-34-1h41" stroke="#f38abe" stroke-width="5" stroke-linecap="round"/>
-      <path d="M-34 11h29" stroke="#68e2b9" stroke-width="5" stroke-linecap="round"/>
-      <path d="M-50 27h100l-8 7h-84z" fill="#7465b3"/>
+    <g transform="translate(312 94)">
+      <rect width="130" height="144" rx="13" fill="url(#panel)" stroke="#7460ad"/>
+      <rect class="light s2" width="130" height="144" rx="13" fill="url(#shine)" stroke="#c2aaff" stroke-width="2"/>
+      <text x="11" y="17" font-size="10" fill="#a99be0">03</text>
+      <use href="#backend" x="30" y="20" width="70" height="70"/>
+      <text x="65" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#eee5ff">Backend</text>
+      <text x="65" y="130" text-anchor="middle" font-size="11" fill="#b5acd6">Spring Boot</text>
     </g>
-    <g class="pulse p2" fill="none" stroke="#5bded8" stroke-width="2"><circle cx="275" cy="124" r="48"/></g>
-    <g stroke="#76e5db" stroke-width="3" fill="none"><path d="M275 94l-27 31m27-31 27 31m-54 0-16 27m16-27 15 27m39-27-15 27m15-27 16 27"/></g>
-    <g fill="url(#blue)" stroke="#a6f9f5" stroke-width="2">
-      <circle cx="275" cy="94" r="8"/><circle cx="248" cy="125" r="7"/><circle cx="302" cy="125" r="7"/>
-      <circle cx="232" cy="152" r="5"/><circle cx="263" cy="152" r="5"/><circle cx="287" cy="152" r="5"/><circle cx="318" cy="152" r="5"/>
+    <g transform="translate(458 94)">
+      <rect width="130" height="144" rx="13" fill="url(#panel)" stroke="#607caf"/>
+      <rect class="light s3" width="130" height="144" rx="13" fill="url(#shine)" stroke="#9dbdff" stroke-width="2"/>
+      <text x="11" y="17" font-size="10" fill="#a5baff">04</text>
+      <use href="#frontend" x="30" y="20" width="70" height="70"/>
+      <text x="65" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#dce7ff">Frontend</text>
+      <text x="65" y="130" text-anchor="middle" font-size="11" fill="#acbde4">React UI</text>
     </g>
-    <g class="pulse p3" fill="none" stroke="#a98bff" stroke-width="2"><rect x="397" y="76" width="106" height="94" rx="13"/></g>
-    <g transform="translate(450 116)" stroke="#c5b3ff" stroke-width="2" stroke-linejoin="round">
-      <path d="M-38-10L0-28l38 18L0 8z" fill="url(#violet)"/>
-      <path d="M-38-10V3L0 21 38 3v-13L0 8z" fill="#6c57cf"/>
-      <path d="M-38 10v13L0 41l38-18V10L0 28z" fill="#8e75e9"/>
-      <path d="M0 8v13m0 7v13" fill="none"/>
+    <g transform="translate(604 94)">
+      <rect width="130" height="144" rx="13" fill="url(#panel)" stroke="#a45f97"/>
+      <rect class="light s4" width="130" height="144" rx="13" fill="url(#shine)" stroke="#f2a5db" stroke-width="2"/>
+      <text x="11" y="17" font-size="10" fill="#e7a5d5">05</text>
+      <use href="#testing" x="30" y="20" width="70" height="70"/>
+      <text x="65" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#ffe1f5">Testing</text>
+      <text x="65" y="130" text-anchor="middle" font-size="11" fill="#d5b0d2">Verify</text>
     </g>
-    <g class="pulse p4" fill="none" stroke="#f391c7" stroke-width="2"><rect x="578" y="77" width="94" height="93" rx="13"/></g>
-    <g transform="translate(625 122)">
-      <rect x="-31" y="-37" width="62" height="75" rx="7" fill="#31224c" stroke="#ec9bd1" stroke-width="2.5"/>
-      <rect x="-13" y="-42" width="26" height="10" rx="4" fill="url(#pink)"/>
-      <path d="M-21-12l5 5 9-11m-14 24l5 5 9-11m-14 24l5 5 9-11" fill="none" stroke="#76ead0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M1-12h19M1 6h19M1 24h19" stroke="#eeb1db" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(750 94)">
+      <rect width="130" height="144" rx="13" fill="url(#panel)" stroke="#548b9e"/>
+      <rect class="light s5" width="130" height="144" rx="13" fill="url(#shine)" stroke="#8af1df" stroke-width="2"/>
+      <text x="11" y="17" font-size="10" fill="#86d6d1">06</text>
+      <use href="#launch" x="30" y="20" width="70" height="70"/>
+      <text x="65" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#d2fff6">Launch</text>
+      <text x="65" y="130" text-anchor="middle" font-size="11" fill="#a8d2d3">Share project</text>
     </g>
-    <g class="pulse p5" fill="none" stroke="#70e4cb" stroke-width="2"><circle cx="800" cy="124" r="47"/></g>
-    <g transform="translate(800 121)">
-      <g class="float">
-        <path d="M-35 31q10-16 24-19l11 6 11-6q14 3 24 19z" fill="#6651ba" stroke="#ab98f4" stroke-width="2"/>
-        <path d="M-12 16Q-18-14 0-39 18-14 12 16L0 24z" fill="#e3e8ff" stroke="#9cb9ff" stroke-width="2"/>
-        <circle cy="-9" r="7" fill="url(#blue)" stroke="#8792e4" stroke-width="2"/>
-        <path d="M-7 21L0 39 7 21z" fill="#ffb16f"/>
-      </g>
+    <g font-size="12" fill="#c4bce5">
+      <circle cx="322" cy="297" r="4" fill="#77e9d5"/><text x="333" y="301">learn</text>
+      <circle cx="412" cy="297" r="4" fill="#ae94ff"/><text x="423" y="301">build</text>
+      <circle cx="507" cy="297" r="4" fill="#ef9ed6"/><text x="518" y="301">test</text>
+      <circle cx="595" cy="297" r="4" fill="#88adff"/><text x="606" y="301">share</text>
     </g>
-    <g text-anchor="middle" font-size="15" fill="#d5c8ff">
-      <text x="100" y="213">write Java</text><text x="275" y="213">solve DSA</text><text x="450" y="213">build app</text><text x="625" y="213">test</text><text x="800" y="213">launch</text>
-    </g>
-    <g text-anchor="middle" font-size="11" fill="#9b96bf">
-      <text x="100" y="230">source code</text><text x="275" y="230">algorithms</text><text x="450" y="230">full stack</text><text x="625" y="230">check results</text><text x="800" y="230">share project</text>
-    </g>
-    <g font-size="12" fill="#b9b1dc"><circle cx="343" cy="268" r="4" fill="#65e2bb"/><text x="354" y="272">learn</text><circle cx="422" cy="268" r="4" fill="#a78bfa"/><text x="433" y="272">build</text><circle cx="503" cy="268" r="4" fill="#ec90c8"/><text x="514" y="272">repeat</text></g>
   </g>
-  <rect x="1" y="1" width="898" height="298" rx="18" fill="none" stroke="#63559a" stroke-opacity=".8"/>
+  <rect x="1" y="1" width="898" height="322" rx="20" fill="none" stroke="#6959a0"/>
 </svg>
