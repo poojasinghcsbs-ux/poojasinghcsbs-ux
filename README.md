@@ -64,7 +64,11 @@
 
 ## 📈 GitHub Stats
 
+<p align="center"><strong>📅 Contributions in the last year</strong> · <a href="https://github.com/poojasinghcsbs-ux#contributions">View GitHub contribution graph</a></p>
+
 <p align="center"><img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=poojasinghcsbs-ux&theme=tokyonight" alt="GitHub profile details and contribution graph" /></p>
+
+<p align="center"><strong>📊 Repository activity</strong> · The stats card counts commits separately from total contributions.</p>
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=poojasinghcsbs-ux&theme=tokyonight" alt="GitHub statistics" />
@@ -80,3 +84,7 @@
 ## 💡 Quote of the Day
 
 <p align="center"><img width="85%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote of the Day" /></p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=poojasinghcsbs-ux&label=Profile%20views&color=8b5cf6&style=flat" alt="Profile views counter" />
+</p>
