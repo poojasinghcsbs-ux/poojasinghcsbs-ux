@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" role="img" aria-label="Pooja Singh, Java and full stack developer">
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#17172e"/><stop offset=".55" stop-color="#29204c"/><stop offset="1" stop-color="#182f4b"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#e8b7ff"/><stop offset="1" stop-color="#8baaff"/></linearGradient>
+ <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#7056ad"/><stop offset="1" stop-color="#32467f"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#a78bfa" stop-opacity=".46"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect width="920" height="260" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="920" height="260" fill="url(#base)"/><circle cx="727" cy="120" r="200" fill="url(#halo)"/>
+<g fill="none" stroke="#aa9be8" opacity=".18"><path d="M0 222Q240 170 440 230T920 193"/><path d="M0 234Q240 182 440 242T920 205"/><circle cx="735" cy="122" r="112"/><circle cx="735" cy="122" r="128" stroke-dasharray="3 7"/></g>
+<g fill="#dfc5ff" opacity=".8"><circle cx="31" cy="34" r="2"/><circle cx="352" cy="28" r="2"/><circle cx="562" cy="47" r="2"/><circle cx="861" cy="53" r="2.5"/><circle cx="890" cy="194" r="2"/><path d="M535 91l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M841 115l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+<rect x="42" y="39" width="173" height="27" rx="13.5" fill="#3d315f" stroke="#a78bfa" stroke-opacity=".7"/><text x="128" y="57" fill="#ddc7ff" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">DEVELOPER PROFILE</text>
+<text x="42" y="122" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="48" font-weight="700">Pooja Singh</text>
+<text x="44" y="158" fill="url(#accent)" font-family="Verdana,Arial,sans-serif" font-size="22" font-weight="700">Java · DSA · Full Stack</text>
+<text x="44" y="192" fill="#c9c5e4" font-family="Verdana,Arial,sans-serif" font-size="15">Learning today, building tomorrow.</text>
+<g transform="translate(602 25)">
+ <ellipse cx="129" cy="209" rx="112" ry="12" fill="#10152b" opacity=".55"/>
+ <path d="M84 103c-12-22-3-63 42-65 46-2 63 30 50 70l-12 33H94z" fill="#3d2b57" stroke="#c4a8f2" stroke-width="3"/>
+ <path d="M99 128q-23 9-32 49l114 1q-5-40-36-51z" fill="#a78bfa" stroke="#dacaff" stroke-width="3"/>
+ <path d="M103 82q13-8 26-25 18 22 40 26v20q-3 29-31 37-31-6-35-33z" fill="#ffd5bb" stroke="#69425e" stroke-width="2.5"/>
+ <path d="M104 82q14-9 24-26 18 23 41 27" fill="none" stroke="#3d2b57" stroke-width="6" stroke-linecap="round"/>
+ <g fill="#3d2b57"><ellipse cx="117" cy="98" rx="3" ry="5"/><ellipse cx="151" cy="98" rx="3" ry="5"/></g>
+ <g fill="#f18b99" opacity=".8"><ellipse cx="110" cy="109" rx="6" ry="3"/><ellipse cx="158" cy="109" rx="6" ry="3"/></g>
+ <path d="M127 111q7 8 15 0" fill="none" stroke="#9d5261" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M65 150h119l-12 48H77z" fill="url(#screen)" stroke="#d6c5ff" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M70 199h110l11 7H59z" fill="#a99be6" stroke="#ddd1ff" stroke-width="2" stroke-linejoin="round"/>
+ <path d="M115 169l-7 7 7 7m18-14 7 7-7 7m-6-18-7 21" fill="none" stroke="#e8d8ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M190 155h23v25q-2 9-12 9t-11-9z" fill="#ffc587" stroke="#ffe4c7" stroke-width="2"/><path d="M213 160h4q9 0 8 8t-12 8" fill="none" stroke="#ffe4c7" stroke-width="3"/>
+ <path d="M198 150q-5-6 2-13m7 13q-4-6 3-13" fill="none" stroke="#e7caff" stroke-width="2.5" stroke-linecap="round"/>
+</g></g></svg>
